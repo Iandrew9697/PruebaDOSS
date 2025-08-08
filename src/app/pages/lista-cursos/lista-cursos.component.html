@@ -1,0 +1,25 @@
+<div class="container mt-5">
+    <h3 class="mb-4">Lista de Cursos</h3>
+    <table class="table table-bordered">
+        <thead class="table-light">
+            <tr>
+                <th>Nombre</th>
+                <th>Descripción</th>
+                <th>Duración</th>
+                <th>Profesor</th>
+                <th>Categoría</th>
+                <th>Fecha Inicio</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let curso of cursos">
+                <td>{{curso.nombre | uppercaseCustom}}</td>
+                <td>{{curso.descripcion}}</td>
+                <td>{{curso.duracion | horasPipe}}</td>
+                <td>{{curso.profesor}}</td>
+                <td>{{curso.categoria}}</td>
+                <td>{{curso.fechaInicio}}</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
